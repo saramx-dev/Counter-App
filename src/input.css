@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom Shadow */
+  --shadow-xl: -4px -4px 20px 4px rgba(109, 171, 252, 1);
+  --shadow-counter-lg: 2px 2px 8px 0 rgba(0, 0, 0, 1);
+  --shadow-box-shadow: 1px 1px 8px 0 rgba(0, 0, 0, 1);
+  /* Breakpoints */
+  --breakpoint-desktop-1xl: 1300px;
+  /* Animation */
+  --animate-pop: pop 0.15s ease-out;
+
+  @keyframes pop {
+    0%,
+    100% {
+      transform: scale(1);
+    }
+    50% {
+      transform: scale(1.2);
+    }
+  }
+}
+
+@layer components {
+  button {
+    @apply p-3 text-xl font-bold rounded-lg bg-blue-500 text-[#f5f5f5] cursor-pointer shadow-box-shadow  transition-all duration-300 ease-in-out  hover:brightness-[0.85] hover:-translate-y-0.5 animate-pop;
+  }
+}
+@layer utilities {
+  #counter {
+    width: 100%;
+    max-width: 150px;
+    background: #f4f2f2;
+    padding: 20px 10px;
+    margin-inline: auto;
+    font-size: 30px;
+    box-shadow: 2px 2px 8px 0 rgba(0, 0, 0, 1);
+    border-radius: 8px;
+    font-weight: 700;
+  }
+  .positive {
+    color: green;
+  }
+  .negative {
+    color: red;
+  }
+  .zero {
+    color: black;
+  }
+}

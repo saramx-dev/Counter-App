@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./style.css" />
+  <title>A Counter with Reset and Save</title>
+</head>
+
+<body class="font-serif grid place-content-center text-center mx-auto my-20">
+  <div class=" w-full md:max-w-3xl bg-yellow-50 py-10 px-5 rounded-2xl shadow-xl space-y-10">
+    <h2 class="text-2xl md:text-4xl desktop-1xl:text-6xl font-black">Counter JS Challenge
+    </h2>
+    <p id="counter" class="zero" role="status">0</p>
+
+    <div id="countBtn" class=" max-w-52 grid grid-cols-2 gap-3 mx-auto">
+      <button class="bg-green-800" id="increase">+</button>
+      <button class="bg-red-800" id="decrease">-</button>
+      <button id="reset">Reset</button>
+      <button id="save"> Save</button>
+      <button class="col-span-full" id="load">Load</button>
+    </div>
+  </div>
+  <!-- JS File -->
+  <script src="./script.js"></script>
+</body>
+
+</html>
