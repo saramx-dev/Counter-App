@@ -9,7 +9,7 @@ This project focuses on clean state management, event handling, and basic persis
 ---
 
 ## Links
-- Live: [Live Demo]()
+- Live: [Live Demo](https://saramx-dev.github.io/Counter-App/)
   
 ----  
 ## 🚀 Features
